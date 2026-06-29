@@ -1,0 +1,18 @@
+{
+  "appName":        { "message": "브라우저 전체화면" },
+  "appDesc":        { "message": "영상에 마우스를 올리면 브라우저 내에서 전체화면으로 확장합니다" },
+  "actionTitle":    { "message": "브라우저 전체화면" },
+  "floatBtnLabel":  { "message": "전체화면" },
+  "floatBtnTitle":  { "message": "브라우저 전체화면 모드" },
+  "exitBtn":        { "message": "나가기" },
+  "toggleOn":       { "message": "전체화면 켜기" },
+  "toggleOff":      { "message": "전체화면 끄기" },
+  "statusActive":   { "message": "활성 중" },
+  "statusInactive": { "message": "비활성" },
+  "unsupported":    { "message": "이 페이지에서는 사용할 수 없습니다." },
+  "positionLabel":  { "message": "플로팅 버튼 위치" },
+  "noVideo":        { "message": "페이지에 영상이 없습니다." },
+  "multiVideo":     { "message": "영상 $COUNT$개 감지 · 가장 큰 화면 기준",
+                      "placeholders": { "count": { "content": "$1" } } },
+  "aboutDesc":      { "message": "해당 확장 프로그램은 Claude를 사용해서 제작 되었습니다." }
+}

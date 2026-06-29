@@ -1,0 +1,18 @@
+{
+  "appName":        { "message": "Browser Theater" },
+  "appDesc":        { "message": "Hover over a video to expand it to fill the browser viewport" },
+  "actionTitle":    { "message": "Browser Theater" },
+  "floatBtnLabel":  { "message": "Theater" },
+  "floatBtnTitle":  { "message": "Browser Theater Mode" },
+  "exitBtn":        { "message": "Exit" },
+  "toggleOn":       { "message": "Enable Theater" },
+  "toggleOff":      { "message": "Disable Theater" },
+  "statusActive":   { "message": "Active" },
+  "statusInactive": { "message": "Inactive" },
+  "unsupported":    { "message": "Not available on this page." },
+  "positionLabel":  { "message": "Floating Button Position" },
+  "noVideo":        { "message": "No video detected on this page." },
+  "multiVideo":     { "message": "$COUNT$ videos detected · using largest",
+                      "placeholders": { "count": { "content": "$1" } } },
+  "aboutDesc":      { "message": "This extension was built using Claude." }
+}

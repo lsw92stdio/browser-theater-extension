@@ -1,0 +1,88 @@
+html.bt-mode,
+html.bt-mode body {
+  overflow: hidden !important;
+}
+
+/* 뷰포트 전체를 덮는 고정 컨테이너 */
+.bt-wrapper {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 2147483647 !important;
+  background: #000 !important;
+  overflow: hidden !important;
+}
+
+/* 나가기 버튼 */
+.bt-exit-btn {
+  position: absolute !important;
+  z-index: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background: rgba(0, 0, 0, 0.6) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  font-size: 13px !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  cursor: pointer !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.2s !important;
+}
+
+.bt-wrapper:hover .bt-exit-btn {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.bt-exit-btn:hover {
+  background: rgba(0, 0, 0, 0.88) !important;
+}
+
+/* 나가기 버튼 위치: 플로팅 버튼 설정과 동일한 8방향 */
+.bt-exit-pos-top-left     { top: 14px !important;    left: 14px !important; }
+.bt-exit-pos-top          { top: 14px !important;    left: 50% !important; transform: translateX(-50%) !important; }
+.bt-exit-pos-top-right    { top: 14px !important;    right: 14px !important; }
+.bt-exit-pos-right        { top: 50% !important;     right: 14px !important; transform: translateY(-50%) !important; }
+.bt-exit-pos-bottom-right { bottom: 14px !important;  right: 14px !important; }
+.bt-exit-pos-bottom       { bottom: 14px !important;  left: 50% !important; transform: translateX(-50%) !important; }
+.bt-exit-pos-bottom-left  { bottom: 14px !important;  left: 14px !important; }
+.bt-exit-pos-left         { top: 50% !important;      left: 14px !important; transform: translateY(-50%) !important; }
+
+/* 플로팅 호버 버튼 */
+.bt-float-btn {
+  position: fixed !important;
+  z-index: 2147483646 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  padding: 7px 13px !important;
+  background: rgba(0, 0, 0, 0.72) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  cursor: pointer !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+  transition: opacity 0.18s ease !important;
+  white-space: nowrap !important;
+}
+
+/* opacity는 거리에 따라 JS가 인라인으로 직접 제어 (여기서는 표시/클릭 가능 여부만) */
+.bt-float-btn.bt-float-visible {
+  pointer-events: auto !important;
+}
+
+.bt-float-btn:hover {
+  background: rgba(0, 0, 0, 0.9) !important;
+}

@@ -1,0 +1,18 @@
+{
+  "appName":        { "message": "ブラウザシアター" },
+  "appDesc":        { "message": "動画にマウスを乗せるとブラウザ内で全画面表示に拡大します" },
+  "actionTitle":    { "message": "ブラウザシアター" },
+  "floatBtnLabel":  { "message": "全画面" },
+  "floatBtnTitle":  { "message": "ブラウザシアターモード" },
+  "exitBtn":        { "message": "閉じる" },
+  "toggleOn":       { "message": "全画面にする" },
+  "toggleOff":      { "message": "全画面を解除" },
+  "statusActive":   { "message": "有効" },
+  "statusInactive": { "message": "無効" },
+  "unsupported":    { "message": "このページでは使用できません。" },
+  "positionLabel":  { "message": "フローティングボタンの位置" },
+  "noVideo":        { "message": "このページに動画はありません。" },
+  "multiVideo":     { "message": "動画 $COUNT$ 個検出 · 最大画面を優先",
+                      "placeholders": { "count": { "content": "$1" } } },
+  "aboutDesc":      { "message": "この拡張機能はClaudeを使用して制作されました。" }
+}
